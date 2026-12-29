@@ -10,6 +10,12 @@
 - 公开副本测试：核心 243 项通过；DSH 插件 84/84 通过；iOS 通用构建通过（不签名）。
 - 说明：作者自用原始环境最初使用 `DSH——Daily/Daily` 文件夹；公开版不再依赖该名称，仅作为历史说明保留在 README。
 
+## 2026-12-29 — Optional local iOS installer
+
+- 新增 `scripts/ios_local_install.sh`：可选的 iPhone 本地自动安装流程（自动识别 Team ID / 设备、按 `--bundle-id` 在临时副本替换 bundle id、`xcodegen`、自动签发、`xcodebuild`、`devicectl` 安装、可选 `--launch`、临期描述文件缓存刷新、`--dry-run` / `--build-only`）。
+- 新增 `docs/INSTALL_IOS.md`：手动 Xcode 与自动脚本两种路径、免费签名续期与故障排查。
+- README 增补自动化安装入口；未改变默认的手动安装方式。
+
 ## 原始个人开发版（未公开数据）
 
 - 2026-12-21 至 2026-12-24：iOS App 与 DSH 插件从零实现，并完成 12 项真机 UI 测试、244 项核心检查与 84 项插件测试；

@@ -16,6 +16,7 @@
 - `ios/fixtures/`：**合成 demo 数据**（虚构内容），用于本地试跑和自动化测试。仓库不包含任何真实备忘录数据。
 - `docs/`：架构、v3 文本格式与测试说明。
 - `scripts/seed_ui_tests.sh`：把合成 fixture 写入真机 App 沙盒的 UI 测试辅助脚本（需要自备设备 UDID）。
+- `scripts/ios_local_install.sh`：**可选的自动化本地安装脚本**（自动识别 Team/设备、构建、签发并安装到 iPhone；支持 `--dry-run`、`--build-only`、`--launch`），详见 [docs/INSTALL_IOS.md](docs/INSTALL_IOS.md)。
 
 ## 功能概览
 
@@ -64,6 +65,14 @@
 ### 2. 构建并安装 iPhone App
 
 环境：macOS、Xcode（iOS 17+ SDK）、Apple ID（免费 Personal Team 也可）。
+
+**想省事可以用可选的自动化脚本**（推荐先 `--dry-run` 看计划）：
+
+```bash
+scripts/ios_local_install.sh --bundle-id com.yourname.sharedmemo --launch
+```
+
+自动识别 Team/设备、生成临时工程（不修改仓库源码）、`-allowProvisioningUpdates` 构建、`devicectl` 安装，并在免费签名临近过期时刷新描述文件。完整参数、手动 Xcode 步骤与故障排查见 [docs/INSTALL_IOS.md](docs/INSTALL_IOS.md)。以下仍是手动方式：
 
 ```bash
 brew install xcodegen            # 或者使用你已有的 XcodeGen
@@ -170,6 +179,7 @@ xcodebuild test -project MemoPhone.xcodeproj -scheme MemoPhone \
 
 - [docs/V3_FORMAT.md](docs/V3_FORMAT.md)：v3 文本结构、编号、完成行、提醒、日志与示例；
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)：App 与插件架构、写入/冲突/提醒/后台刷新流程；
+- [docs/INSTALL_IOS.md](docs/INSTALL_IOS.md)：iPhone 手动 Xcode 与自动化本地安装（可选）说明；
 - [docs/TESTING.md](docs/TESTING.md)：核心、插件、UI 测试说明与合成 fixture；
 - [dsh-plugin/README.md](dsh-plugin/README.md)：插件接口、配置与详细行为；
 - [SECURITY.md](SECURITY.md)、[PRIVACY.md](PRIVACY.md)；
