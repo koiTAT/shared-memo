@@ -7,7 +7,8 @@ DSH 官方插件市场（`dshmarket` / 自定义插件索引）的目录来自 [
 - **PR**：https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/27789
 - **分支**：`koiTAT:add-koitat-shared-memo-entry`（在 fork `koiTAT/awesome-dsh-plugin` 上）
 - **条目文件**：`data/plugins/koiTAT__shared-memo--dsh-plugin.yml`
-- **提交时的检查**：`PR check` 通过（success），PR 状态 `open`、`mergeable_state: clean`
+- **检查状态（2026-12-29）**：`PR check` workflow 通过（success）；`Submission gate` 唯一失败项是仓库年龄 `0.0 days old (needs 1)`，其余条目格式/`dsh.bundle` 检查通过。GitHub 提示该检查会**自动重跑**，约 24 小时后自行清除，无需重开/重推 PR（仓库创建于 2026-12-29 04:02 UTC，预计 2026-12-30 04:02 UTC 后达标）。
+- **PR 状态**：open，等待仓库年龄门槛自动清除后由维护者审核/合并
 - **仓库 topic**：`dsh-plugin` 已添加
 
 > PR 合并前不会出现在市场里；合并后 `awesome-dsh-plugin.com` / `dshmarket` / 索引会在下一次自动刷新时收录（通常约一天内）。状态以 PR 页面为准。

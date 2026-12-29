@@ -19,7 +19,7 @@
 ## 2026-12-29 — DSH 插件市场条目
 
 - 仓库添加 `dsh-plugin` topic；提交 [awesome-dsh-plugin PR #27789](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/27789)，新增 `data/plugins/koiTAT__shared-memo--dsh-plugin.yml`（monorepo 子目录条目 `koiTAT/shared-memo#dsh-plugin`，分类 `ui`）。
-- PR 自动检查通过；当前等待维护者审核/合并，合并后市场自动收录（通常约一天内）。详情见 `docs/MARKETPLACE.md`。
+- `PR check` 通过；`Submission gate` 仅因仓库刚创建（<1 天）未通过，GitHub 会在约 24 小时后自动重跑清除（无需重推/重开 PR）；之后等待维护者审核/合并，合并后市场自动收录（通常约一天内）。详情见 `docs/MARKETPLACE.md`。
 
 ## 原始个人开发版（未公开数据）
 
