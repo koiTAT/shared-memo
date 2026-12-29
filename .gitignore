@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Local tooling
+.tools/
+tools/
+.build/
+
+# Xcode / DerivedData
+DerivedData/
+build/
+*.xcresult
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Signing / personal machine state
+*.mobileprovision
+*.p12
+*.certSigningRequest
+*.cer
+*.key
+.env
+.env.*
+ios/MemoPhone.xcodeproj/project.xcworkspace/xcuserdata/
+ios/MemoPhone.xcodeproj/xcuserdata/
+
+# Local logs and scratch
+*.log
+README 2.md

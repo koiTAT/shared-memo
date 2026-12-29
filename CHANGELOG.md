@@ -1,0 +1,17 @@
+# Changelog
+
+## 2026-12-29 — Public sanitized snapshot
+
+- 创建公开脱敏副本（`ios/` + `dsh-plugin/` + 文档/合成 fixtures）。
+- 移除真实备忘录内容、真实截图、设备 UDID、个人 Team ID、个人路径、个人默认文件夹约定与个人签名脚本。
+- 文件夹选择改为通用逻辑：iOS App 接受任意包含可选文件的文件夹，不再要求 `DSH——Daily/Daily`；DSH 插件默认路径改为通用的 `SharedMemo` 并继续支持 `folderPath` / `filePath` 配置。
+- 新增合成 demo 数据：`ios/fixtures/demo/`、`ios/fixtures/demo-reminder/`，以及 `scripts/seed_ui_tests.sh`。
+- 新增 MIT `LICENSE`、`SECURITY.md`、`PRIVACY.md`、`README.md`、`docs/`（V3 格式、架构、测试）与 `.gitignore`。
+- 公开副本测试：核心 243 项通过；DSH 插件 84/84 通过；iOS 通用构建通过（不签名）。
+- 说明：作者自用原始环境最初使用 `DSH——Daily/Daily` 文件夹；公开版不再依赖该名称，仅作为历史说明保留在 README。
+
+## 原始个人开发版（未公开数据）
+
+- 2026-12-21 至 2026-12-24：iOS App 与 DSH 插件从零实现，并完成 12 项真机 UI 测试、244 项核心检查与 84 项插件测试；
+- 功能包括：v3 多文档、直接编辑/排序、提醒与通知动作、自动备份/恢复、收藏/最近、搜索、DOCX 导入、快捷指令/分享/Widget、后台刷新等。
+- 原始工作区及其真实备忘录、截图、签名与定时任务不包含在本公开仓库中。

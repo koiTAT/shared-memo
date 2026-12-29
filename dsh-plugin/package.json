@@ -1,0 +1,36 @@
+{
+  "name": "@dsh-local/view-33e72814-d211-4097-ae6f-f967f3897a04",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared memo: a persistent left-sidebar page for every file in an iCloud Drive folder. Valid v3 .txt/.md files are full memo documents with records, updates, completion, direct edit, reorder, AI-statements editing, search/filters and idle auto-refresh/sync status; other text files are plain-text editable; .docx files get read-only preview and import (memo or Markdown); other files are read-only previewed when text-like.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
