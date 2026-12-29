@@ -16,6 +16,11 @@
 - 新增 `docs/INSTALL_IOS.md`：手动 Xcode 与自动脚本两种路径、免费签名续期与故障排查。
 - README 增补自动化安装入口；未改变默认的手动安装方式。
 
+## 2026-12-29 — DSH 插件市场条目
+
+- 仓库添加 `dsh-plugin` topic；提交 [awesome-dsh-plugin PR #27789](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/27789)，新增 `data/plugins/koiTAT__shared-memo--dsh-plugin.yml`（monorepo 子目录条目 `koiTAT/shared-memo#dsh-plugin`，分类 `ui`）。
+- PR 自动检查通过；当前等待维护者审核/合并，合并后市场自动收录（通常约一天内）。详情见 `docs/MARKETPLACE.md`。
+
 ## 原始个人开发版（未公开数据）
 
 - 2026-12-21 至 2026-12-24：iOS App 与 DSH 插件从零实现，并完成 12 项真机 UI 测试、244 项核心检查与 84 项插件测试；

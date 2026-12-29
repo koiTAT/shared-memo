@@ -116,6 +116,8 @@ xcodebuild build-for-testing \
 
 更完整的安装、接口、配置和设计见 [dsh-plugin/README.md](dsh-plugin/README.md)。
 
+**DSH 插件市场**：已向 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 提交条目 PR [#27789](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/27789)（CI 通过，等待审核/合并；合并后市场通常一天内自动收录）。状态与条目内容见 [docs/MARKETPLACE.md](docs/MARKETPLACE.md)。
+
 ### 4. 运行测试
 
 **核心引擎（243 项检查，纯 Swift，不需要真机）**
@@ -179,6 +181,7 @@ xcodebuild test -project MemoPhone.xcodeproj -scheme MemoPhone \
 
 - [docs/V3_FORMAT.md](docs/V3_FORMAT.md)：v3 文本结构、编号、完成行、提醒、日志与示例；
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)：App 与插件架构、写入/冲突/提醒/后台刷新流程；
+- [docs/MARKETPLACE.md](docs/MARKETPLACE.md)：DSH 插件市场条目 PR 与安装状态；
 - [docs/INSTALL_IOS.md](docs/INSTALL_IOS.md)：iPhone 手动 Xcode 与自动化本地安装（可选）说明；
 - [docs/TESTING.md](docs/TESTING.md)：核心、插件、UI 测试说明与合成 fixture；
 - [dsh-plugin/README.md](dsh-plugin/README.md)：插件接口、配置与详细行为；
